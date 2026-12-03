@@ -125,3 +125,7 @@ Samples/                   Optional default bank, bundled into each build
 
 To rename the product, change `PRODUCT_NAME`, `COMPANY_NAME`, `BUNDLE_ID` and
 `PLUGIN_MANUFACTURER_CODE` in `CMakeLists.txt`. Keep `PLUGIN_CODE` unique to this plug-in.
+
+## License
+
+AGPL-3.0. See [LICENSE](LICENSE). TapeBank is built on [JUCE](https://juce.com), which is free for open-source projects under the AGPLv3, so the plugin uses the same license.
